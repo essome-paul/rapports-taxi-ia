@@ -1,0 +1,5 @@
+# Environnement virtuel : ce dossier ci et tout ce qu'il contient.
+.venv/            
+__pycache__/
+.env
+credentials.json   
