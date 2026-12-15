@@ -17,7 +17,7 @@
 ## Feuille de route 
 
 - [x] Palier 0 : Présentation du projet.
-- [ ] Palier 1 : Bilan calculé depuis le fichier JSON.
+- [x] Palier 1 : Bilan calculé depuis le fichier JSON.
 - [ ] Palier 2 : Tests automatiques.
 - [ ] Palier 3 : Écriture dans Google Sheets.
 - [ ] Palier 4 : Lecture de la photo par Gemini.

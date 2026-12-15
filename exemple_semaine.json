@@ -1,0 +1,52 @@
+{
+    "chauffeur": "Chauffeur1",
+    "vehicule": "VéhiculeA",
+    "date_debut": "2026-12-06",
+    "entrees": [
+        {
+            "date": "2026-12-06",
+            "recette": 15000
+        },
+        {
+            "date": "2026-12-07",
+            "recette": 15000
+        },
+        {
+            "date": "2026-12-08",
+            "recette": 15000
+        },
+        {
+            "date": "2026-12-09",
+            "recette": 15000
+        },
+        {
+            "date": "2026-12-10",
+            "recette": 15000
+        },
+        {
+            "date": "2026-12-11",
+            "recette": 15000
+        },
+        {
+            "date": "2026-12-12",
+            "recette": 15000
+        }
+    ],
+    "sorties": [
+        {
+            "date": "2026-12-07",
+            "montant": 3500,
+            "motif": "vidange"
+        },
+        {
+            "date": "2026-12-09",
+            "montant": 10000,
+            "motif": "assurance"
+        },
+        {
+            "date": "2026-12-11",
+            "montant": 15000,
+            "motif": "achat ventilateur"
+        }
+    ]
+}
