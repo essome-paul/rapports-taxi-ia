@@ -18,7 +18,8 @@
 
 - [x] Palier 0 : Présentation du projet.
 - [x] Palier 1 : Bilan calculé depuis le fichier JSON.
-- [ ] Palier 2 : Tests automatiques.
+- [x] Palier 2 : Tests automatiques.
+![Tests](https://github.com/essome-paul/rapports-taxi-ia/actions/workflows/tests.yml/badge.svg)
 - [ ] Palier 3 : Écriture dans Google Sheets.
 - [ ] Palier 4 : Lecture de la photo par Gemini.
 - [ ] Palier 5 : Interface Streamlit.

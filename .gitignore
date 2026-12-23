@@ -6,3 +6,6 @@ credentials.json
 
 #fichiers personnels
 Brouillon*.py 
+
+#Dossier de cache créé par pytest 
+.pytest_cache/
